@@ -1,0 +1,506 @@
+# LLM-QA Ignore File
+# Files and patterns listed here will be marked as "ignored" during scanning
+# Syntax: one pattern per line, comments start with #
+
+# ===================
+# Directories (end with /)
+# ===================
+node_modules/
+__pycache__/
+.git/
+.svn/
+.hg/
+.vscode/
+.idea/
+dist/
+build/
+out/
+target/
+.next/
+.nuxt/
+coverage/
+.nyc_output/
+vendor/
+venv/
+.venv/
+env/
+.env/
+eggs/
+.eggs/
+.cache/
+
+# ===================
+# Config Files
+# ===================
+*.json
+*.yaml
+*.yml
+*.toml
+*.cfg
+*.ini
+*.config.js
+*.config.mjs
+*.config.ts
+
+# ===================
+# Lock Files
+# ===================
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+poetry.lock
+
+# ===================
+# Documentation
+# ===================
+*.md
+*.txt
+LICENSE
+LICENSE.*
+CHANGELOG
+CONTRIBUTING
+README
+readme
+
+# ===================
+# Assets & Media
+# ===================
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.ico
+*.webp
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.mp4
+*.mp3
+*.wav
+*.avi
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# ===================
+# Environment & Dotfiles
+# ===================
+.env
+.env.*
+*.env
+.gitignore
+.gitattributes
+.editorconfig
+.prettierrc
+.eslintrc
+.babelrc
+.dockerignore
+.npmignore
+
+# ===================
+# Build & Docker
+# ===================
+Dockerfile
+docker-compose.yml
+docker-compose.yaml
+Makefile
+
+# ===================
+# Hidden files
+# ===================
+.*
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+.vs/
+.exe
+.pdb
+.dll
+.nupkg
+.xml
+.cache
+.resources
+.resx
+.Designer.cs
+.vsidx
+read.lock
+.accdb
+.xsc
+.xsd
+.xss
+.bmp
+.encrypted
+.config
+.user
+packages/
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+app/EmployeeScreen/Management.jsx
+app/EmployeeScreen/Save.jsx
+app/EmployeeScreen/index.js
+app/LogIn.jsx
+app/Navigation.jsx
+app/OfferScreen/Management.jsx
+app/OfferScreen/Save.jsx
+app/OfferScreen/index.js
+app/ProductScreen/Management.jsx
+app/ProductScreen/Save.jsx
+app/ProductScreen/index.js
+app/Rate.jsx
+assets/icons/EmployeeScreen/index.js
+assets/icons/GraphScreen/index.js
+assets/icons/OfferScreen/index.js
+assets/icons/ProductGroupsScreen/index.js
+assets/icons/ProductScreen/index.js
+components/AddComponent/index.jsx
+components/Button/index.jsx
+components/Employee/index.jsx
+components/Header/index.jsx
+components/Offer/index.jsx
+components/Product/index.jsx
+components/TxtBox/index.jsx
+components/index.js
+constants/icons.js
+constants/images.js
+constants/index.js
+constants/theme.js
+firestore.rules
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+.cursor/rules
+.github/CODEOWNERS
+.well-known/csaf/2017/juice-shop-sa-20200513-express-jwt.json.asc
+.well-known/csaf/2017/juice-shop-sa-20200513-express-jwt.json.sha512
+.well-known/csaf/2021/juice-shop-sa-20211014-proto.json.asc
+.well-known/csaf/2021/juice-shop-sa-20211014-proto.json.sha512
+.well-known/csaf/2024/juice-shop-sa-disclaimer.json.asc
+.well-known/csaf/2024/juice-shop-sa-disclaimer.json.sha512
+.well-known/csaf/changes.csv
+.zap/rules.tsv
+data/static/codefixes/accessLogDisclosureChallenge_1_correct.ts
+data/static/codefixes/accessLogDisclosureChallenge_2.ts
+data/static/codefixes/accessLogDisclosureChallenge_3.ts
+data/static/codefixes/accessLogDisclosureChallenge_4.ts
+data/static/codefixes/adminSectionChallenge_1_correct.ts
+data/static/codefixes/adminSectionChallenge_2.ts
+data/static/codefixes/adminSectionChallenge_3.ts
+data/static/codefixes/adminSectionChallenge_4.ts
+data/static/codefixes/changeProductChallenge_1.ts
+data/static/codefixes/changeProductChallenge_2.ts
+data/static/codefixes/changeProductChallenge_3_correct.ts
+data/static/codefixes/changeProductChallenge_4.ts
+data/static/codefixes/dbSchemaChallenge_1.ts
+data/static/codefixes/dbSchemaChallenge_2_correct.ts
+data/static/codefixes/dbSchemaChallenge_3.ts
+data/static/codefixes/directoryListingChallenge_1_correct.ts
+data/static/codefixes/directoryListingChallenge_2.ts
+data/static/codefixes/directoryListingChallenge_3.ts
+data/static/codefixes/directoryListingChallenge_4.ts
+data/static/codefixes/exposedMetricsChallenge_1.ts
+data/static/codefixes/exposedMetricsChallenge_2.ts
+data/static/codefixes/exposedMetricsChallenge_3_correct.ts
+data/static/codefixes/forgedReviewChallenge_1.ts
+data/static/codefixes/forgedReviewChallenge_2_correct.ts
+data/static/codefixes/forgedReviewChallenge_3.ts
+data/static/codefixes/localXssChallenge_1.ts
+data/static/codefixes/localXssChallenge_2_correct.ts
+data/static/codefixes/localXssChallenge_3.ts
+data/static/codefixes/localXssChallenge_4.ts
+data/static/codefixes/loginAdminChallenge_1.ts
+data/static/codefixes/loginAdminChallenge_2.ts
+data/static/codefixes/loginAdminChallenge_3.ts
+data/static/codefixes/loginAdminChallenge_4_correct.ts
+data/static/codefixes/loginBenderChallenge_1.ts
+data/static/codefixes/loginBenderChallenge_2_correct.ts
+data/static/codefixes/loginBenderChallenge_3.ts
+data/static/codefixes/loginBenderChallenge_4.ts
+data/static/codefixes/loginJimChallenge_1_correct.ts
+data/static/codefixes/loginJimChallenge_2.ts
+data/static/codefixes/loginJimChallenge_3.ts
+data/static/codefixes/loginJimChallenge_4.ts
+data/static/codefixes/nftMintChallenge_1.sol
+data/static/codefixes/nftMintChallenge_2.sol
+data/static/codefixes/nftMintChallenge_3.sol
+data/static/codefixes/nftMintChallenge_4_correct.sol
+data/static/codefixes/nftUnlockChallenge_1.sol
+data/static/codefixes/nftUnlockChallenge_2_correct.sol
+data/static/codefixes/nftUnlockChallenge_3.sol
+data/static/codefixes/nftUnlockChallenge_4.sol
+data/static/codefixes/noSqlReviewsChallenge_1.ts
+data/static/codefixes/noSqlReviewsChallenge_2.ts
+data/static/codefixes/noSqlReviewsChallenge_3_correct.ts
+data/static/codefixes/redirectChallenge_1.ts
+data/static/codefixes/redirectChallenge_2.ts
+data/static/codefixes/redirectChallenge_3.ts
+data/static/codefixes/redirectChallenge_4_correct.ts
+data/static/codefixes/redirectCryptoCurrencyChallenge_1.ts
+data/static/codefixes/redirectCryptoCurrencyChallenge_2.ts
+data/static/codefixes/redirectCryptoCurrencyChallenge_3_correct.ts
+data/static/codefixes/redirectCryptoCurrencyChallenge_4.ts
+data/static/codefixes/registerAdminChallenge_1.ts
+data/static/codefixes/registerAdminChallenge_2.ts
+data/static/codefixes/registerAdminChallenge_3_correct.ts
+data/static/codefixes/registerAdminChallenge_4.ts
+data/static/codefixes/resetPasswordMortyChallenge_1.ts
+data/static/codefixes/resetPasswordMortyChallenge_2.ts
+data/static/codefixes/resetPasswordMortyChallenge_3.ts
+data/static/codefixes/resetPasswordMortyChallenge_4_correct.ts
+data/static/codefixes/restfulXssChallenge_1_correct.ts
+data/static/codefixes/restfulXssChallenge_2.ts
+data/static/codefixes/restfulXssChallenge_3.ts
+data/static/codefixes/restfulXssChallenge_4.ts
+data/static/codefixes/scoreBoardChallenge_1_correct.ts
+data/static/codefixes/scoreBoardChallenge_2.ts
+data/static/codefixes/scoreBoardChallenge_3.ts
+data/static/codefixes/tokenSaleChallenge_1.ts
+data/static/codefixes/tokenSaleChallenge_2.ts
+data/static/codefixes/tokenSaleChallenge_3_correct.ts
+data/static/codefixes/unionSqlInjectionChallenge_1.ts
+data/static/codefixes/unionSqlInjectionChallenge_2_correct.ts
+data/static/codefixes/unionSqlInjectionChallenge_3.ts
+data/static/codefixes/weakPasswordChallenge_1_correct.ts
+data/static/codefixes/weakPasswordChallenge_2.ts
+data/static/codefixes/weakPasswordChallenge_3.ts
+data/static/codefixes/weakPasswordChallenge_4.ts
+data/static/codefixes/web3SandboxChallenge_1_correct.ts
+data/static/codefixes/web3SandboxChallenge_2.ts
+data/static/codefixes/web3SandboxChallenge_3.ts
+data/static/codefixes/web3WalletChallenge_1.sol
+data/static/codefixes/web3WalletChallenge_2.sol
+data/static/codefixes/web3WalletChallenge_3_correct.sol
+data/static/codefixes/web3WalletChallenge_4.sol
+data/static/codefixes/xssBonusChallenge_1_correct.ts
+data/static/codefixes/xssBonusChallenge_2.ts
+data/static/codefixes/xssBonusChallenge_3.ts
+data/static/codefixes/xssBonusChallenge_4.ts
+data/static/owasp_promo.vtt
+data/static/web3-snippets/BEEToken.sol
+data/static/web3-snippets/BeeFaucet.sol
+data/static/web3-snippets/ETHWalletBank.sol
+data/static/web3-snippets/HoneyPotNFT.sol
+data/static/web3-snippets/JuiceShopSBT.sol
+encryptionkeys/jwt.pub
+encryptionkeys/premium.key
+frontend/src/app/Models/backup.model.ts
+frontend/src/app/Models/challenge.model.ts
+frontend/src/app/Models/deliveryMethod.model.ts
+frontend/src/app/Models/hint.model.ts
+frontend/src/app/Models/product.model.ts
+frontend/src/app/Models/review.model.ts
+frontend/src/app/Models/securityQuestion.model.ts
+frontend/src/app/Services/address.service.spec.ts
+frontend/src/app/Services/administration.service.spec.ts
+frontend/src/app/Services/basket.service.spec.ts
+frontend/src/app/Services/captcha.service.spec.ts
+frontend/src/app/Services/challenge.service.spec.ts
+frontend/src/app/Services/chatbot.service.spec.ts
+frontend/src/app/Services/code-fixes.service.spec.ts
+frontend/src/app/Services/code-snippet.service.spec.ts
+frontend/src/app/Services/complaint.service.spec.ts
+frontend/src/app/Services/configuration.service.spec.ts
+frontend/src/app/Services/country-mapping.service.spec.ts
+frontend/src/app/Services/data-subject.service.spec.ts
+frontend/src/app/Services/delivery.service.spec.ts
+frontend/src/app/Services/feedback.service.spec.ts
+frontend/src/app/Services/form-submit.service.spec.ts
+frontend/src/app/Services/hints.service.spec.ts
+frontend/src/app/Services/image-captcha.service.spec.ts
+frontend/src/app/Services/languages.service.spec.ts
+frontend/src/app/Services/local-backup.service.spec.ts
+frontend/src/app/Services/order-history.service.spec.ts
+frontend/src/app/Services/payment.service.spec.ts
+frontend/src/app/Services/photo-wall.service.spec.ts
+frontend/src/app/Services/product-review.service.spec.ts
+frontend/src/app/Services/product.service.spec.ts
+frontend/src/app/Services/quantity.service.spec.ts
+frontend/src/app/Services/recycle.service.spec.ts
+frontend/src/app/Services/security-answer.service.spec.ts
+frontend/src/app/Services/security-question.service.spec.ts
+frontend/src/app/Services/snack-bar-helper.service.spec.ts
+frontend/src/app/Services/socket-io.service.spec.ts
+frontend/src/app/Services/track-order.service.spec.ts
+frontend/src/app/Services/two-factor-auth-service.spec.ts
+frontend/src/app/Services/user.service.spec.ts
+frontend/src/app/Services/vuln-lines.service.spec.ts
+frontend/src/app/Services/wallet.service.spec.ts
+frontend/src/app/Services/window-ref.service.spec.ts
+frontend/src/app/about/about.component.html
+frontend/src/app/about/about.component.scss
+frontend/src/app/about/about.component.spec.ts
+frontend/src/app/accounting/accounting.component.html
+frontend/src/app/accounting/accounting.component.scss
+frontend/src/app/accounting/accounting.component.spec.ts
+frontend/src/app/address-create/address-create.component.html
+frontend/src/app/address-create/address-create.component.scss
+frontend/src/app/address-create/address-create.component.spec.ts
+frontend/src/app/address-select/address-select.component.html
+frontend/src/app/address-select/address-select.component.scss
+frontend/src/app/address-select/address-select.component.spec.ts
+frontend/src/app/address/address.component.html
+frontend/src/app/address/address.component.scss
+frontend/src/app/address/address.component.spec.ts
+frontend/src/app/administration/administration.component.html
+frontend/src/app/administration/administration.component.scss
+frontend/src/app/administration/administration.component.spec.ts
+frontend/src/app/app.component.html
+frontend/src/app/app.component.scss
+frontend/src/app/app.component.spec.ts
+frontend/src/app/app.guard.spec.ts
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+benchmarks/middleware.js
+benchmarks/run
+examples/auth/views/foot.ejs
+examples/auth/views/head.ejs
+examples/auth/views/login.ejs
+examples/ejs/public/stylesheets/style.css
+examples/ejs/views/footer.html
+examples/ejs/views/header.html
+examples/ejs/views/users.html
+examples/error-pages/views/404.ejs
+examples/error-pages/views/500.ejs
+examples/error-pages/views/error_header.ejs
+examples/error-pages/views/footer.ejs
+examples/error-pages/views/index.ejs
+examples/mvc/controllers/pet/views/edit.ejs
+examples/mvc/controllers/pet/views/show.ejs
+examples/mvc/controllers/user/views/edit.hbs
+examples/mvc/controllers/user/views/list.hbs
+examples/mvc/controllers/user/views/show.hbs
+examples/mvc/public/style.css
+examples/mvc/views/404.ejs
+examples/mvc/views/5xx.ejs
+examples/route-separation/public/style.css
+examples/route-separation/views/footer.ejs
+examples/route-separation/views/header.ejs
+examples/route-separation/views/index.ejs
+examples/route-separation/views/posts/index.ejs
+examples/route-separation/views/users/edit.ejs
+examples/route-separation/views/users/index.ejs
+examples/route-separation/views/users/view.ejs
+examples/search/public/index.html
+examples/view-locals/views/index.ejs
+test/fixtures/blog/index.html
+test/fixtures/blog/post/index.tmpl
+test/fixtures/broken.send
+test/fixtures/default_layout/name.tmpl
+test/fixtures/default_layout/user.tmpl
+test/fixtures/email.tmpl
+test/fixtures/local_layout/user.tmpl
+test/fixtures/name.tmpl
+test/fixtures/todo.html
+test/fixtures/user.html
+test/fixtures/user.tmpl
+test/fixtures/users/index.html
+test/support/env.js
+test/support/tmpl.js
+test/support/utils.js
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+assets/
+components/
+constants/
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+examples/
+demos/
+samples/
+benchmarks/
+test/
+tests/
+__tests__/
+spec/
+docs/
+doc/
+*.ejs
+*.hbs
+*.pug
+*.jade
+*.mustache
+*.html
+*.css
+*.scss
+*.less
+.cursor/
+.github/
+.well-known/
+.zap/
+encryptionkeys/
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+*.Designer.cs
+*.resx
+*.Designer.cs.dll
+*.resources
+*.cache
+*.encrypted
+*.accdb
+*.xsc
+*.xsd
+*.xss
+*.config
+*.user
+*.exe
+*.pdb
+*.settings
+*.bmp
+obj/
+bin/
+NTP-P1.sln
+packages.config
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+fixtures/
+compiler/apps/playground/public/
+compiler/scripts/release/
+scripts/babel/
+scripts/bench/
+scripts/ci/
+scripts/devtools/
+scripts/error-codes/
+scripts/eslint-rules/
+scripts/eslint/
+scripts/flow/
+scripts/git/
+scripts/jest/
+flow-typed/
+*.js.map
+*.d.ts
+*.sh
+*.wasm
+*.webmanifest
+*.mjs
+*.cjs
+*.ts
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+compiler/apps/playground/
+scripts/
+compiler/scripts/
+*.snapshot
+
+# ===================
+# LLM-Generated Ignores
+# ===================
+secret.key
